@@ -28,7 +28,7 @@ Example of verifying the signature of the source-controller image:
 
 ```shell
 cosign verify <registry>/source-controller:v1.3.0 \
-  --certificate-identity-regexp=^https://github\\.com/controlplaneio-fluxcd/.*$ \
+  --certificate-identity-regexp=^https://github\\.com/controlplaneio/.*$ \
   --certificate-oidc-issuer=https://token.actions.githubusercontent.com
 ```
 
