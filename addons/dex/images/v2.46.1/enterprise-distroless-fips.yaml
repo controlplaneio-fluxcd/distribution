@@ -1,4 +1,4 @@
 images:
   - name: ghcr.io/controlplaneio-fluxcd/distroless-fips/dex
     newTag: v2.46.1
-    digest: sha256:a545b1dc7f74cf062f91d51e42045cc707ac9f49f7c3729b7df162838d98ea9f
+    digest: sha256:87a66439413a1e567d4327bb3a978867eeb9e3006d113dd0b07320336bd3524b
