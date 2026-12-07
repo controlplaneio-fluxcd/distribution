@@ -42,7 +42,7 @@ spec:
     networkPolicy: true
 ```
 
-To access the ControlPlane registry, the `flux-enterprise-auth` Kubernetes secret must be
+To access the ControlPlane Artifact Registry, the `flux-enterprise-auth` Kubernetes secret must be
 created in the `flux-system` namespace and should contain the credentials to pull the enterprise images:
 
 ```shell
@@ -69,10 +69,19 @@ echo $ENTERPRISE_TOKEN | flux-operator distro mirror registry.example.com/fluxcd
   --pull-token-stdin
 ```
 
+> [!WARNING]
+> Pulling the enterprise Flux images from GitHub Container Registry (`ghcr.io`)
+> is deprecated and is being phased out. The ControlPlane Artifact Registry
+> (`cpar.dev`) is the default and recommended source. Use the
+> `--enterprise-registry=ghcr` flag only as a temporary compatibility option;
+> `ghcr.io` will eventually be fully removed as a source of the enterprise
+> Flux images. See the [ControlPlane Artifact Registry documentation](https://docs.cpar.dev)
+> for migration guidance.
+
 To preview which images will be mirrored without writing to the destination registry,
 use the `--dry-run` flag. To verify the provenance of the mirrored images,
 use the `--verify` flag to check the signatures of the source images
-in the ControlPlane registry with Cosign before copying.
+in the ControlPlane Artifact Registry with Cosign before copying.
 
 Once the distribution is mirrored, point the [FluxInstance](https://fluxoperator.dev/docs/crd/fluxinstance/)
 to the private registry:
