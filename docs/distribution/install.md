@@ -34,7 +34,7 @@ spec:
   distribution:
     version: "2.9.x"
     artifact: "oci://ghcr.io/controlplaneio-fluxcd/flux-operator-manifests"
-    registry: "ghcr.io/controlplaneio-fluxcd/distroless"
+    registry: "cpar.dev/fluxcd/distroless"
     imagePullSecret: "flux-enterprise-auth"
   cluster:
     type: kubernetes
@@ -48,7 +48,7 @@ created in the `flux-system` namespace and should contain the credentials to pul
 ```shell
 echo $ENTERPRISE_TOKEN | flux-operator create secret registry flux-enterprise-auth \
   --namespace flux-system \
-  --server=ghcr.io \
+  --server=cpar.dev \
   --username=flux \
   --password-stdin
 ```
@@ -176,7 +176,7 @@ flux bootstrap github \
   --path=clusters/production \
   --image-pull-secret=flux-enterprise-auth \
   --registry-creds=flux:$ENTERPRISE_TOKEN \
-  --registry=ghcr.io/controlplaneio-fluxcd/distroless
+  --registry=cpar.dev/fluxcd/distroless
 ```
 
 > It is recommended to migrate from Flux CLI bootstrap to the Flux Operator to take
@@ -191,7 +191,7 @@ resource "flux_bootstrap_git" "this" {
   path                 = "clusters/my-cluster"
   image_pull_secret    = "flux-enterprise-auth"
   registry_credentials = "flux:${var.enterprise_token}"
-  registry             = "ghcr.io/controlplaneio-fluxcd/alpine"
+  registry             = "cpar.dev/fluxcd/alpine"
 }
 ```
 
