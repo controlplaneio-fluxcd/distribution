@@ -1,4 +1,4 @@
 images:
   - name: ghcr.io/controlplaneio-fluxcd/flux-mcp-enterprise
     newTag: v0.4.4-stdio-readonly
-    digest: sha256:440904526550f4d7c1bdfc9857d4cab6a4def456b9c24d63ce03cdbffd57aa82
+    digest: sha256:9c7be9904a8fef5a1a0d54bc9cb6d36e796540207c4e467f23495d1dc911f8e2
