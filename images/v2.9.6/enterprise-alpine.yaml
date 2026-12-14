@@ -16,7 +16,7 @@ images:
     digest: sha256:c36528439f8e58f7ca47582d225fcc4b0f0acddf6838883225735d01e7d6f8c0
   - name: ghcr.io/controlplaneio-fluxcd/alpine/image-automation-controller
     newTag: v1.2.5
-    digest: sha256:1c78dfe07605cd731a5c69623cbb86135c7cd6d903bbbdcec4137965dfae1dac
+    digest: sha256:1f82e05f5eef9677384177a64cb74136c086de4b4bdba150ac62585c78519645
   - name: ghcr.io/controlplaneio-fluxcd/alpine/source-watcher
     newTag: v2.2.4
-    digest: sha256:95b7c4f5063b86d99209c89f3ba9e432399aa134d81f3c2ea7ece7ed06f000a0
+    digest: sha256:ce9dc66380d73c00a1ce06c98139a10e60dcbba09b852d219b938dab2b05060f
