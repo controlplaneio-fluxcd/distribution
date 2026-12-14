@@ -16,7 +16,7 @@ images:
     digest: sha256:8c8177460ff7783663f3181093314a3ada5465ea1c6903c072fa2610e49637e3
   - name: ghcr.io/controlplaneio-fluxcd/distroless/image-automation-controller
     newTag: v1.2.5
-    digest: sha256:157d836017b2919ced027509b16b78404a1f04715618ad8455836059b8b39dbc
+    digest: sha256:17bfb591938b5603eed2fa5a05db0d9802f2c1871c3e04e520b19e566e44895c
   - name: ghcr.io/controlplaneio-fluxcd/distroless/source-watcher
     newTag: v2.2.4
-    digest: sha256:add3aae765c5f307115e2f3643e7a0b2a0ccb0dfcc2525b5f24f4c33e299a992
+    digest: sha256:ea17019c1069d2e34e56b5451e7f7f4707d01e796711edef44a91ae1efd1dc87
