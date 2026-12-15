@@ -2,11 +2,12 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { contactUrl } from '../../lib/nav';
 
-const plans: { name: string; scope: string; price: string | null; featured: boolean }[] = [
-  { name: 'CPEF-1', scope: 'Up to 1 cluster or 10 nodes', price: '$1,250', featured: false },
-  { name: 'CPEF-10', scope: 'Up to 10 clusters or 100 nodes', price: '$6,250', featured: true },
-  { name: 'CPEF-25', scope: 'Up to 25 clusters or 250 nodes', price: '$10,500', featured: false },
-  { name: 'CPEF-100', scope: 'Up to 100 clusters or 1000 nodes', price: null, featured: false },
+const plans: { name: string; scope: string; featured: boolean }[] = [
+  { name: 'CPEF-1', scope: '1 cluster (10 nodes)', featured: false },
+  { name: 'CPEF-10', scope: '10 clusters (100 nodes)', featured: false },
+  { name: 'CPEF-25', scope: '25 clusters (250 nodes)', featured: false },
+  { name: 'CPEF-50', scope: '50 clusters (500 nodes)', featured: true },
+  { name: 'CPEF-100', scope: '100 clusters (1,000 nodes)', featured: false },
 ];
 
 const included = [
@@ -73,15 +74,11 @@ const consultancy = [
       <h2 class="visually-hidden" id="subscription-plans">Subscription plans</h2>
       <div class="plans">
         {
-          plans.map(({ name, scope, price, featured }) => (
+          plans.map(({ name, scope, featured }) => (
             <div class:list={['plan', { featured }]}>
               {featured && <p class="flag">Most popular</p>}
               <h3>{name}</h3>
               <p class="scope">{scope}</p>
-              <p class="price">
-                {price ?? 'Custom'}
-                <span class="period">{price ? 'USD / month, billed annually' : 'contact us for a quote'}</span>
-              </p>
               <a class:list={['button', { 'button-primary': featured }]} href={contactUrl} target="_blank" rel="noopener">
                 Contact us
               </a>
@@ -314,24 +311,9 @@ const consultancy = [
     margin: 0 0 1.5rem;
   }
 
-  .price {
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    margin: auto 0 1.5rem;
-  }
-
-  .period {
-    display: block;
-    font-size: 0.78rem;
-    font-weight: 500;
-    color: var(--muted);
-    letter-spacing: 0;
-    margin-top: 0.2rem;
-  }
-
   .plan .button {
     justify-content: center;
+    margin-top: auto;
   }
 
   .included {
