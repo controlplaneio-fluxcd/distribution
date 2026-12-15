@@ -255,8 +255,8 @@ const consultancy = [
 
   .plans {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
-    gap: 1.1rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.65rem;
     align-items: stretch;
   }
 
@@ -264,7 +264,7 @@ const consultancy = [
     position: relative;
     display: flex;
     flex-direction: column;
-    padding: 1.75rem 1.4rem 1.5rem;
+    padding: 1.5rem 0.6rem 1.25rem;
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
     background: var(--bg-soft);
@@ -306,7 +306,7 @@ const consultancy = [
   }
 
   .scope {
-    font-size: 0.88rem;
+    font-size: 0.76rem;
     color: var(--muted);
     margin: 0 0 1.5rem;
   }
@@ -496,6 +496,21 @@ const consultancy = [
     line-height: 1.5;
     color: rgba(222, 233, 248, 0.72);
     margin: 0;
+  }
+
+  @media (max-width: 60rem) {
+    .plans {
+      grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+      gap: 1.1rem;
+    }
+
+    .plan {
+      padding: 1.75rem 1.4rem 1.5rem;
+    }
+
+    .scope {
+      font-size: 0.88rem;
+    }
   }
 
   @media (max-width: 760px) {
