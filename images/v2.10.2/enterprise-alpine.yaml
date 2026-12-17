@@ -1,22 +1,22 @@
 images:
   - name: ghcr.io/controlplaneio-fluxcd/alpine/source-controller
     newTag: v1.10.3
-    digest: sha256:60437cf3716ac66f6fab88fbf309d522191d8ecbdbd4eb7b1e0759c1ac086895
+    digest: sha256:ac1b03ae963b9e6afa556ffff43fe4315413c615c7608550814b069f5fb71f63
   - name: ghcr.io/controlplaneio-fluxcd/alpine/kustomize-controller
     newTag: v1.10.3
-    digest: sha256:5a407912bf9ce63f84dc4218f68116d44bf4d79adc03a8068a290a3ac47fb904
+    digest: sha256:802505185bfebb3b48cc65dc44c644e991490cd8d2c6c1d5dadd29738acf966a
   - name: ghcr.io/controlplaneio-fluxcd/alpine/helm-controller
     newTag: v1.7.3
-    digest: sha256:614ad7131a99132511043b6905b150dd23f9b8931fce5e82101252dfcae04eba
+    digest: sha256:327702b102e55dc74c24428bbe8562f2c5d6e633ede005cc3fd6272c04d635e3
   - name: ghcr.io/controlplaneio-fluxcd/alpine/notification-controller
     newTag: v1.10.2
-    digest: sha256:d967051baefc70b6f953d991e717e2d429a82993e4b454153b1930d2a9ea2cc3
+    digest: sha256:98a0979816c4142ed7cb5e97259eda3b15f5cfb3d25421d46aa1ebe6e9c9ddb5
   - name: ghcr.io/controlplaneio-fluxcd/alpine/image-reflector-controller
     newTag: v1.3.1
-    digest: sha256:9c01e1d5c4fcf3f08856be5ab564945055e38e82602d7920b4f07d5244c8ab81
+    digest: sha256:fb47769fabb3a10418aa9f7b72099f4df340ae13db07f0db51d78d38861b2fce
   - name: ghcr.io/controlplaneio-fluxcd/alpine/image-automation-controller
     newTag: v1.3.1
-    digest: sha256:cf6f921cd8f92c5382442402bc914909e8fb968bb61eabf00588c3cedfb7f755
+    digest: sha256:7e656e8f4188a39c5efc0ba1eec84e8b0f5de47904a648baaf6bcd9fe43d8d4c
   - name: ghcr.io/controlplaneio-fluxcd/alpine/source-watcher
     newTag: v2.3.2
-    digest: sha256:1142e964765731b593bfa32c2cdd347c04e27043506f8859e766a9cad547b6dc
+    digest: sha256:09d10c1f78fb02aad634863e5f77a90d980ca980c3454d6f1ab5d79a393399bf
