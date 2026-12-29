@@ -80,6 +80,12 @@ For each Flux minor release, the ControlPlane team maintains a VEX document with
 list of vulnerabilities that do not affect the Flux controllers. The VEX documents
 are available in the enterprise distribution repository under the `vex` directory.
 
+A statement names the controller image by its name alone, such as `pkg:oci/source-controller`,
+so it applies to the image in any registry, including a private copy. A statement about
+an OS package or a Go module lists it as a subcomponent of the controller images,
+and does not apply to other images that contain the same package.
+The documents can be used with Trivy and Grype.
+
 Example of scanning the source-controller image with [Trivy](https://github.com/aquasecurity/trivy)
 using the VEX document:
 
