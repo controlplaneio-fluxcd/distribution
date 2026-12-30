@@ -10,7 +10,7 @@ images:
     digest: sha256:456af429c97b157490c29ea8f4d426717fed8ef1bd6d0f4cc5377ce4b9430b87
   - name: ghcr.io/controlplaneio-fluxcd/alpine/notification-controller
     newTag: v1.10.2
-    digest: sha256:68bed426fab01dfcf77ebeb46429f809041b32b8ddb211e00cba467ea0030744
+    digest: sha256:51bfd9077c4dd6c7477bbf9ad34463852aa7ab548feff8cb93b4021e50268052
   - name: ghcr.io/controlplaneio-fluxcd/alpine/image-reflector-controller
     newTag: v1.3.1
     digest: sha256:b1fd82ac01abec96490cc3a1f106d45fe793a18933ea4e66195f6f889d6ae73a
